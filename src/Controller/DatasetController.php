@@ -27,7 +27,7 @@ final class DatasetController extends AbstractController
         $result = $this->service->getDataset();
 
         return new JsonResponse(
-            $result->payload(),
+            $result,
             $result->status(),
             $result->headers()
         );
