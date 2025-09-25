@@ -1,0 +1,7 @@
+nelmio_api_doc:
+    documentation:
+        info:
+            title: Dataset API
+            version: 1.0.0
+    areas:
+        path_patterns: [ ^/process-huge-dataset, ^/docs ]

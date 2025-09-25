@@ -1,0 +1,7 @@
+framework:
+    lock:
+        resources:
+            # global/default factory → service id: lock.factory
+            default: '%env(REDIS_URL)%'
+            # named factory      → service id: lock.factory.dataset_refresh
+            dataset_refresh: '%env(REDIS_URL)%'
